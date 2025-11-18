@@ -1,0 +1,417 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  background-color: #131921;
+  color: white;
+}
+
+#navbelt {
+  background: linear-gradient(92.41deg, #003d32, #04734b);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 60px;
+  padding: 0 20px;
+}
+
+#logo img {
+  height: 40px;
+  cursor: pointer;
+}
+
+#location {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  cursor: pointer;
+}
+
+#location img {
+  height: 25px;
+}
+
+.loc {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.loc .top {
+  font-size: 0.8rem;
+}
+
+.loc .bottom {
+  font-weight: bold;
+}
+
+#button {
+  display: flex;
+  flex: 1;
+  max-width: 800px;
+  margin: 0 10px;
+}
+
+#button input {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  outline: none;
+  border-radius: 4px 0 0 4px;
+  font-size: medium;
+}
+
+#button button {
+  background-color: #a9176f;
+  border: none;
+  padding: 0 15px;
+  border-radius: 0 4px 4px 0;
+  cursor: pointer;
+}
+
+#button button img {
+  height: 25px;
+}
+
+#button:hover {
+  box-shadow: 0 0 8px black;
+}
+
+button:hover {
+  filter: brightness(0.8);
+}
+
+#button button img:hover {
+  box-shadow: none;
+  filter: none;
+}
+
+#lang {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  cursor: pointer;
+}
+
+#lang img {
+  height: 20px;
+}
+
+.user.button {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.user.button .top {
+  font-size: 0.8rem;
+
+}
+
+.user.button .bottom {
+  font-weight: bold;
+}
+
+#navbelt>div:last-child {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  cursor: pointer;
+}
+
+#navbelt>div:last-child img {
+  height: 25px;
+}
+
+.whiteborder:hover {
+  border: white 1px solid;
+  padding: 5px;
+}
+
+#navbar {
+  background-color: #085749;
+  padding: 8px 20px;
+}
+
+#navbar nav {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+#navbar nav span {
+  color: white;
+  text-decoration: none;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+#navbar nav a:hover {
+  border: white 1px solid;
+  padding: 5px;
+}
+
+main {
+  background-color: #E3E6E6;
+}
+
+.hero-section {
+  margin: 0 10px;
+  background-image: url(img/81mLoEvjbEL._SX3000.jpg);
+  background-size: cover;
+  height: 600px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.hero-section::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 500px;
+  background: linear-gradient(to bottom, rgba(255, 255, 255, 0), #E3E6E6);
+  pointer-events: none;
+}
+
+.hero-msg {
+  background-color: white;
+  color: black;
+  width: 97%;
+  height: 40px;
+  padding: 10px 40px;
+  margin-bottom: 315px;
+  text-align: center;
+  font-size: 0.90rem;
+}
+
+.hero-msg a {
+  text-decoration: none;
+  color: #2162a1;
+}
+
+.container {
+  max-width: 1500px;
+  margin: -300px auto 0 auto;
+  padding: 0 20px;
+  position: relative;
+  z-index: 10;
+}
+
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+
+.box-container {
+  background: white;
+  padding: 20px;
+  height: 420px;
+}
+
+.box-container h2 {
+  margin-bottom: 15px;
+  font-size: 21px;
+  padding-top: 20px;
+}
+
+.box-container {
+  display: flex;
+  flex-direction: column;
+}
+
+.box-container .img-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  flex-grow: 1;
+}
+
+.box-container a {
+  margin-top: 35px;
+  text-decoration: none;
+  font-size: 13px;
+  color: #2162a1;
+}
+
+.img {
+  display: flex;
+  flex-direction: column;
+}
+
+.img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  cursor: pointer;
+}
+
+.img span {
+  font-size: 0.85rem;
+  margin-top: 5px;
+}
+
+.carousel-box {
+  background: white;
+  padding: 20px;
+  margin: 20px;
+  border-radius: 4px;
+  position: relative;
+  overflow: hidden;
+}
+
+.carousel-box h2 {
+  margin-bottom: 15px;
+  font-size: 1.4rem;
+}
+
+.carousel {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  padding-bottom: 10px;
+}
+
+.carousel img {
+  height: 200px;
+  flex-shrink: 0;
+}
+
+.arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: white;
+  border: none;
+  font-size: 30px;
+  width: 45px;
+  height: 60px;
+  cursor: pointer;
+  z-index: 10;
+  border-radius: 4px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
+  opacity: 0.9;
+}
+
+.arrow:hover {
+  opacity: 1;
+}
+
+.arrow.left {
+  left: 0;
+}
+
+.arrow.right {
+  right: 0;
+}
+
+.last-box {
+  display: block;
+  background: white;
+  padding: 20px;
+  height: 150px;
+  text-align: center;
+}
+
+.last-box h2 {
+  margin-bottom: 15px;
+  font-size: 1.4rem;
+  padding-top: 20px;
+}
+.last-box span {
+  display: block;
+  align-items: center;
+  background-color: #ffd814;
+  font-size: 16px;
+  padding: 7px 20px;
+  border-radius: 30px;
+  width: 17%;
+  cursor: pointer;
+  margin: 0 auto;
+}
+
+.last-box span a {
+  text-decoration: none;
+  color: black;
+}
+
+.last-box .start-here {
+  margin-top: 10px;
+  font-size: 0.9rem;
+}
+
+.last-box .start-here a {
+  text-decoration: none;
+  color: #2162a1;
+}
+
+.nav-foot {
+  background-color: #37475A;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.nav-foot:hover {
+  background-color: #485769;
+}
+
+.nav-foot a {
+  color: white;
+  font-size: 1rem;
+  text-decoration: none;
+}
+
+.footer-content {
+  background-color: #232F3E;
+  color: white;
+  padding: 40px 20px;
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+}
+
+.footer-section {
+  display: table;
+  margin: 0 auto;
+}
+
+.footer-section h3 {
+  margin-bottom: 15px;
+}
+
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-section ul li {
+  margin-bottom: 10px;
+}
+
+.footer-section ul li a {
+  color: white;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.footer-section ul li a:hover {
+  text-decoration: underline;
+}
